@@ -1,0 +1,8 @@
+# Private or created on each computer: never upload
+data/
+.streamlit/secrets.toml
+.env
+
+venv/
+__pycache__/
+*.pyc

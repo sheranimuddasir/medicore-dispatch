@@ -1,0 +1,7 @@
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.5.4
+scikit-learn==1.9.1
+plotly==7.3.0
+tzdata
+anthropic  # optional: reads the caller's text with Claude if a key is set
